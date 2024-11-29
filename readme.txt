@@ -1,0 +1,42 @@
+=== Guest Order Migrator for WooCommerce ===
+Contributors: polyplugins
+Tags: woocommerce, guest orders, order migration, customer accounts 
+Requires at least: 6.5
+Tested up to: 6.7.1
+Stable tag: 1.0.0
+Requires PHP: 7.4
+License: GPLv3
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+
+Allow customers to link previous guest orders to their WooCommerce accounts for a better account experience and continuity of their order history.
+
+
+== Description ==
+
+The Guest Order Migrator for WooCommerce plugin provides logged-in customers with the ability to migrate any past guest orders associated with their email into their WooCommerce account. This feature is beneficial for both customers and store owners, ensuring that all order histories are easily accessible in one place.
+
+Key Features:
+
+* Automated Guest Order Detection: Finds any past guest orders made with the customer's email address.
+* Simple Migration Process: Adds a migration link to the orders page in the customer account.
+* AJAX-Powered Migration: Provides a smooth, responsive experience.
+* WooCommerce High-Performance Order Storage (HPOS) Compatibility: Fully compatible with HPOS.
+
+
+== Installation ==
+
+1. Backup WordPress
+1. Upload the plugin files to the `/wp-content/plugins/` directory, or install the plugin through the WordPress plugins screen directly.
+1. Activate the plugin through the 'Plugins' screen in WordPress
+
+
+== Screenshots ==
+
+1. Order Migration Notice
+
+
+== Changelog ==
+
+= 1.0.0 =
+* Initial Release
+
