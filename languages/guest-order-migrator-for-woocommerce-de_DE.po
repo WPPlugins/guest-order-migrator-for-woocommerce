@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Guest Order Migrator for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-14 06:19+0000\n"
+"PO-Revision-Date: 2025-02-14 07:21+0000\n"
+"Last-Translator: \n"
+"Language-Team: Deutsch\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.7.1; wp-6.7.2\n"
+"X-Domain: guest-order-migrator-for-woocommerce"
+
+#: js/public/account-orders.js:38
+msgid "An unexpected error occurred: "
+msgstr "Ein unerwarteter Fehler ist aufgetreten: "
+
+#: js/public/account-orders.js:10
+msgid "Are you sure you want to migrate your guest orders to your account?"
+msgstr "Möchten Sie Ihre Gastbestellungen wirklich auf Ihr Konto migrieren?"
+
+#: js/public/account-orders.js:36
+msgid "Forbidden"
+msgstr "Verboten"
+
+#. Description of the plugin
+msgid ""
+"Give your customers the ability to import their WooCommerce guest orders "
+"into their account."
+msgstr ""
+"Geben Sie Ihren Kunden die Möglichkeit, ihre WooCommerce-Gastbestellungen in "
+"ihr Konto zu importieren."
+
+#. Name of the plugin
+msgid "Guest Order Migrator for WooCommerce"
+msgstr "Gastbestellungs-Migrator für WooCommerce"
+
+#. Author URI of the plugin
+msgid "https://www.polyplugins.com"
+msgstr "https://www.polyplugins.com"
+
+#. URI of the plugin
+msgid "https://www.polyplugins.com/contact/"
+msgstr "https://www.polyplugins.com/contact/"
+
+#: guest-order-migrator-for-woocommerce.php:110
+msgid "Invalid user."
+msgstr "Ungültiger Benutzer."
+
+#: js/public/account-orders.js:26
+msgid "Migrate Now"
+msgstr "Jetzt migrieren"
+
+#: guest-order-migrator-for-woocommerce.php:128
+msgid "No guest orders found to migrate."
+msgstr "Es wurden keine zu migrierenden Gastaufträge gefunden."
+
+#. Author of the plugin
+msgid "Poly Plugins"
+msgstr "Poly Plugins"
+
+#: guest-order-migrator-for-woocommerce.php:90
+msgid "You have guest orders that are not associated with your account."
+msgstr "Sie haben Gastbestellungen, die nicht mit Ihrem Konto verknüpft sind."
+
+#: guest-order-migrator-for-woocommerce.php:126
+msgid "Your guest orders have been successfully migrated to your account."
+msgstr "Ihre Gastbestellungen wurden erfolgreich auf Ihr Konto migriert."

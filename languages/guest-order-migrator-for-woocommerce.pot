@@ -1,0 +1,75 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Guest Order Migrator for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-14 06:25+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.7.1; wp-6.7.2\n"
+"X-Domain: guest-order-migrator-for-woocommerce"
+
+#. Description of the plugin
+msgid ""
+"Give your customers the ability to import their WooCommerce guest orders "
+"into their account."
+msgstr ""
+
+#. Name of the plugin
+msgid "Guest Order Migrator for WooCommerce"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://www.polyplugins.com"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://www.polyplugins.com/contact/"
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:110
+msgid "Invalid user."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:91
+msgid "Migrate Now"
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:128
+msgid "No guest orders found to migrate."
+msgstr ""
+
+#. Author of the plugin
+msgid "Poly Plugins"
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:90
+msgid "You have guest orders that are not associated with your account."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:126
+msgid "Your guest orders have been successfully migrated to your account."
+msgstr ""
+
+#: js/public/account-orders.js:10
+msgid "Are you sure you want to migrate your guest orders to your account?"
+msgstr ""
+
+#: js/public/account-orders.js:26
+msgid "Migrate Now"
+msgstr ""
+
+#: js/public/account-orders.js:36
+msgid "Forbidden"
+msgstr ""
+
+#: js/public/account-orders.js:38
+msgid "An unexpected error occurred: "
+msgstr ""

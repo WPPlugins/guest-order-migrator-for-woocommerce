@@ -2,8 +2,8 @@
 Contributors: polyplugins
 Tags: woocommerce, guest orders, order migration, customer accounts 
 Requires at least: 6.5
-Tested up to: 6.7.1
-Stable tag: 1.0.0
+Tested up to: 6.8
+Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -36,6 +36,11 @@ Key Features:
 
 
 == Changelog ==
+
+= 1.0.1 =
+* Added: Translations
+* Added: Additional commenting
+* Removed: Error logging that wasn't needed.
 
 = 1.0.0 =
 * Initial Release
