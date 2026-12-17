@@ -4,7 +4,7 @@
  * Plugin Name: Guest Order Migrator for WooCommerce
  * Plugin URI: https://www.polyplugins.com/contact/
  * Description: Give your customers the ability to import their WooCommerce guest orders into their account.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: Poly Plugins
@@ -49,6 +49,13 @@ class Guest_Order_Migrator_For_WooCommerce
    * @var string
    */
   const TOKEN_SENT_META = '_gomfw_confirm_sent';
+
+  /**
+   * User meta key for the email address the confirmation link was sent to.
+   *
+   * @var string
+   */
+  const TOKEN_EMAIL_META = '_gomfw_confirm_email';
 
   /**
    * How long a confirmation link stays valid.
@@ -105,6 +112,9 @@ class Guest_Order_Migrator_For_WooCommerce
 
     // Handle confirmation link requests and password submits
     add_action('template_redirect', array($this, 'handle_confirmation_request'));
+
+    // A pending link only proves the address it was sent to.
+    add_action('profile_update', array($this, 'invalidate_token_on_email_change'), 10, 2);
 
     // Show the confirmation form on the My Account page
     add_filter('the_content', array($this, 'replace_confirmation_content'), 20);
@@ -210,6 +220,7 @@ class Guest_Order_Migrator_For_WooCommerce
     update_user_meta($user->ID, self::TOKEN_HASH_META, $this->hash_token($token));
     update_user_meta($user->ID, self::TOKEN_EXPIRES_META, time() + self::TOKEN_TTL);
     update_user_meta($user->ID, self::TOKEN_SENT_META, time());
+    update_user_meta($user->ID, self::TOKEN_EMAIL_META, $user->user_email);
 
     if (!$this->send_confirmation_email($user, $token)) {
       $this->send_error(__('The confirmation email could not be sent. Please try again.', 'guest-order-migrator-for-woocommerce'));
@@ -377,9 +388,7 @@ class Guest_Order_Migrator_For_WooCommerce
     }
 
     update_user_meta($user->ID, self::CONFIRMED_EMAIL_META, $user->user_email);
-    delete_user_meta($user->ID, self::TOKEN_HASH_META);
-    delete_user_meta($user->ID, self::TOKEN_EXPIRES_META);
-    delete_user_meta($user->ID, self::TOKEN_SENT_META);
+    $this->clear_confirmation_token($user->ID);
 
     $this->link_guest_orders($user);
 
@@ -601,14 +610,59 @@ class Guest_Order_Migrator_For_WooCommerce
       return false;
     }
 
-    $stored  = (string) get_user_meta($user->ID, self::TOKEN_HASH_META, true);
-    $expires = (int) get_user_meta($user->ID, self::TOKEN_EXPIRES_META, true);
+    $stored     = (string) get_user_meta($user->ID, self::TOKEN_HASH_META, true);
+    $expires    = (int) get_user_meta($user->ID, self::TOKEN_EXPIRES_META, true);
+    $issued_for = (string) get_user_meta($user->ID, self::TOKEN_EMAIL_META, true);
 
-    if ('' === $stored || $expires < time()) {
+    if ('' === $stored || '' === $issued_for || $expires < time()) {
+      return false;
+    }
+
+    // The link was proof of the inbox it was sent to, not whatever address the account has now.
+    if (strtolower($issued_for) !== strtolower($user->user_email)) {
       return false;
     }
 
     return hash_equals($stored, $this->hash_token($token));
+  }
+
+  /**
+   * Drop a pending confirmation link when the account email changes.
+   *
+   * WooCommerce lets a customer change their email without proving they own the new address.
+   * The old link must not confirm that new address.
+   *
+   * @param int           $user_id       Updated account ID.
+   * @param \WP_User|null $old_user_data Account data from before this update.
+   * @return void
+   */
+  public function invalidate_token_on_email_change($user_id, $old_user_data = null)
+  {
+    if (!$old_user_data instanceof \WP_User) {
+      return;
+    }
+
+    $user = get_userdata($user_id);
+
+    if (!$user || strtolower($user->user_email) === strtolower($old_user_data->user_email)) {
+      return;
+    }
+
+    $this->clear_confirmation_token($user_id);
+  }
+
+  /**
+   * Remove a pending confirmation link.
+   *
+   * @param int $user_id Account user ID.
+   * @return void
+   */
+  private function clear_confirmation_token($user_id)
+  {
+    delete_user_meta($user_id, self::TOKEN_HASH_META);
+    delete_user_meta($user_id, self::TOKEN_EXPIRES_META);
+    delete_user_meta($user_id, self::TOKEN_SENT_META);
+    delete_user_meta($user_id, self::TOKEN_EMAIL_META);
   }
 
   /**

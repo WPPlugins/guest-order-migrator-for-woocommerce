@@ -3,7 +3,7 @@ Contributors: polyplugins
 Tags: woocommerce, guest orders, order migration, customer accounts 
 Requires at least: 6.5
 Tested up to: 7.2
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 Requires PHP: 7.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -39,7 +39,10 @@ Key Features:
 
 == Changelog ==
 
-= 1.2.0 =
+= 1.1.1 =
+* Added: Handling for if an account email is changed.
+
+= 1.1.0 =
 * Added: Admin notice on WooCommerce 11.0+ asking to deactivate this plugin as it is now deprecated since it's already built into new versions
 * Added: Email confirmation link before guest orders can be linked similar to how latest Woo update handles it
 
