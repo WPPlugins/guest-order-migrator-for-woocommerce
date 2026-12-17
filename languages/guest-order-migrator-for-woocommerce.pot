@@ -1,75 +1,158 @@
-#, fuzzy
+# Copyright (C) 2026 Poly Plugins
+# This file is distributed under the GPL3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Guest Order Migrator for WooCommerce\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 06:25+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: Guest Order Migrator for WooCommerce 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/guest-order-migrator-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: \n"
-"Language: \n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.7.1; wp-6.7.2\n"
-"X-Domain: guest-order-migrator-for-woocommerce"
+"POT-Creation-Date: 2026-12-17T20:43:10+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: guest-order-migrator-for-woocommerce\n"
 
-#. Description of the plugin
-msgid ""
-"Give your customers the ability to import their WooCommerce guest orders "
-"into their account."
-msgstr ""
-
-#. Name of the plugin
+#. Plugin Name of the plugin
+#: guest-order-migrator-for-woocommerce.php
 msgid "Guest Order Migrator for WooCommerce"
 msgstr ""
 
-#. Author URI of the plugin
-msgid "https://www.polyplugins.com"
-msgstr ""
-
-#. URI of the plugin
+#. Plugin URI of the plugin
+#: guest-order-migrator-for-woocommerce.php
 msgid "https://www.polyplugins.com/contact/"
 msgstr ""
 
-#: guest-order-migrator-for-woocommerce.php:110
-msgid "Invalid user."
-msgstr ""
-
-#: guest-order-migrator-for-woocommerce.php:91
-msgid "Migrate Now"
-msgstr ""
-
-#: guest-order-migrator-for-woocommerce.php:128
-msgid "No guest orders found to migrate."
+#. Description of the plugin
+#: guest-order-migrator-for-woocommerce.php
+msgid "Give your customers the ability to import their WooCommerce guest orders into their account."
 msgstr ""
 
 #. Author of the plugin
+#: guest-order-migrator-for-woocommerce.php
 msgid "Poly Plugins"
 msgstr ""
 
-#: guest-order-migrator-for-woocommerce.php:90
-msgid "You have guest orders that are not associated with your account."
+#. Author URI of the plugin
+#: guest-order-migrator-for-woocommerce.php
+msgid "https://www.polyplugins.com"
 msgstr ""
 
-#: guest-order-migrator-for-woocommerce.php:126
+#: guest-order-migrator-for-woocommerce.php:158
+msgid "Confirm your email address to link any past guest orders to this account."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:159
+#: guest-order-migrator-for-woocommerce.php:409
+#: guest-order-migrator-for-woocommerce.php:434
+#: js/public/account-orders.js:26
+#: js/public/account-orders.js:31
+msgid "Confirm email address"
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:178
+#: guest-order-migrator-for-woocommerce.php:223
+msgid "WooCommerce already handles guest order linking. Please deactivate Guest Order Migrator for WooCommerce."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:184
+#: guest-order-migrator-for-woocommerce.php:229
+msgid "Invalid user."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:188
+msgid "This email address is already confirmed."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:196
+msgid "Please wait a minute before requesting another confirmation email."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:206
+msgid "The confirmation email could not be sent. Please try again."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:209
+msgid "Check your inbox for a confirmation link. You will also need to enter your account password."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:233
+msgid "Confirm your email address before guest orders can be linked."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:239
 msgid "Your guest orders have been successfully migrated to your account."
 msgstr ""
 
-#: js/public/account-orders.js:10
-msgid "Are you sure you want to migrate your guest orders to your account?"
+#: guest-order-migrator-for-woocommerce.php:241
+msgid "No guest orders found to migrate."
 msgstr ""
 
-#: js/public/account-orders.js:26
-msgid "Migrate Now"
+#: guest-order-migrator-for-woocommerce.php:268
+msgid "This confirmation link is invalid or has expired. Return to My account > Orders and request a new link."
 msgstr ""
 
-#: js/public/account-orders.js:36
+#: guest-order-migrator-for-woocommerce.php:276
+msgid "You are signed in to a different account. Please log out and open the link again."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:315
+msgid "Authentication failed."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:334
+msgid "The password contains invalid characters."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:344
+msgid "The password you entered is incorrect."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:377
+msgid "Your email address has been confirmed. Matching guest orders are now linked to your account."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:416
+msgid "Return to My account > Orders"
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:425
+msgid "Enter your account password to confirm this email address. Opening the link alone does not confirm it."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:430
+msgid "Password"
+msgstr ""
+
+#. translators: 1: plugins page URL, 2: WooCommerce documentation URL
+#: guest-order-migrator-for-woocommerce.php:460
+#, php-format
+msgid "WooCommerce 11.0 includes guest order linking. Please <a href=\"%1$s\">deactivate Guest Order Migrator for WooCommerce</a>. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more.</a>"
+msgstr ""
+
+#. translators: %s: site name
+#: guest-order-migrator-for-woocommerce.php:589
+#, php-format
+msgid "[%s] Confirm your email address"
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:593
+msgid "Please confirm that you own this email address so past guest orders can be linked to your account."
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:594
+msgid "Confirm your email address:"
+msgstr ""
+
+#: guest-order-migrator-for-woocommerce.php:595
+msgid "This link expires in 24 hours. Opening the link is not enough. You will also need to enter your account password."
+msgstr ""
+
+#: js/public/account-orders.js:34
 msgid "Forbidden"
 msgstr ""
 
-#: js/public/account-orders.js:38
+#: js/public/account-orders.js:36
 msgid "An unexpected error occurred: "
 msgstr ""

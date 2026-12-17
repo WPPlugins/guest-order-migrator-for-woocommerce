@@ -16,3 +16,11 @@
     transform: rotate(360deg);
   }
 }
+
+.guest-order-migrator-confirm {
+  max-width: 32rem;
+}
+
+.guest-order-migrator-confirm .form-row {
+  margin-bottom: 1em;
+}
